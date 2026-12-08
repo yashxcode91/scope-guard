@@ -240,4 +240,3 @@ scope-guard/
 
 Developed and maintained by **Yash Rai** ([yashwardhanrai2007@gmail.com](mailto:yashwardhanrai2007@gmail.com)).
 
-Licensed under the MIT License.
